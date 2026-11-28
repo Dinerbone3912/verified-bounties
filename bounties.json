@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T07:26:42.906Z",
-  "count": 119,
+  "generated": "2026-11-28T19:52:24.000Z",
+  "count": 118,
   "bounties": [
     {
       "id": "gh:6310407130",
@@ -689,6 +689,20 @@
       "flags": []
     },
     {
+      "id": "gh:6667270981",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1445,
+      "title": "[radar] SN open bounty 2026-11-28T15:24",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1445",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-11-28T15:24:28Z",
+      "status": "open",
+      "flags": []
+    },
+    {
       "id": "gh:6657333755",
       "source": "github",
       "repo": "odiseo159-beep/mergit-demo",
@@ -769,20 +783,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-11-27T17:04:07Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6651089787",
-      "source": "github",
-      "repo": "Ikalus1988/MisakaNet",
-      "number": 5903,
-      "title": "[Bounty] Answer the 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5903",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-27T17:03:51Z",
       "status": "open",
       "flags": []
     },
@@ -1151,12 +1151,12 @@
       "flags": []
     },
     {
-      "id": "gh:6641791453",
+      "id": "gh:6641791571",
       "source": "github",
       "repo": "hanzoai/mcp",
-      "number": 73,
-      "title": "[Intern] Automated JSON-RPC E2E test harness for all 13 HIP-0300 unified MCP tools",
-      "url": "https://github.com/hanzoai/mcp/issues/73",
+      "number": 74,
+      "title": "[Intern] Multi-client MCP interoperability matrix (Claude Code, Codex, Cursor, Windsurf, Gemini CLI, VS Code)",
+      "url": "https://github.com/hanzoai/mcp/issues/74",
       "reward_amount": null,
       "reward_currency": null,
       "assigned": false,
@@ -1165,12 +1165,12 @@
       "flags": []
     },
     {
-      "id": "gh:6641791571",
+      "id": "gh:6641791453",
       "source": "github",
       "repo": "hanzoai/mcp",
-      "number": 74,
-      "title": "[Intern] Multi-client MCP interoperability matrix (Claude Code, Codex, Cursor, Windsurf, Gemini CLI, VS Code)",
-      "url": "https://github.com/hanzoai/mcp/issues/74",
+      "number": 73,
+      "title": "[Intern] Automated JSON-RPC E2E test harness for all 13 HIP-0300 unified MCP tools",
+      "url": "https://github.com/hanzoai/mcp/issues/73",
       "reward_amount": null,
       "reward_currency": null,
       "assigned": false,
@@ -1193,12 +1193,12 @@
       "flags": []
     },
     {
-      "id": "gh:6641791317",
+      "id": "gh:6641791236",
       "source": "github",
       "repo": "hanzoai/engine",
-      "number": 165,
-      "title": "[Intern] Streaming tool-calling & JSON-schema structured output conformance suite",
-      "url": "https://github.com/hanzoai/engine/issues/165",
+      "number": 164,
+      "title": "[Intern] Cross-platform local `zen-nano` inference QA (OpenAI, Anthropic, Embeddings & `/ui`)",
+      "url": "https://github.com/hanzoai/engine/issues/164",
       "reward_amount": null,
       "reward_currency": null,
       "assigned": false,
@@ -1207,12 +1207,12 @@
       "flags": []
     },
     {
-      "id": "gh:6641791236",
+      "id": "gh:6641791317",
       "source": "github",
       "repo": "hanzoai/engine",
-      "number": 164,
-      "title": "[Intern] Cross-platform local `zen-nano` inference QA (OpenAI, Anthropic, Embeddings & `/ui`)",
-      "url": "https://github.com/hanzoai/engine/issues/164",
+      "number": 165,
+      "title": "[Intern] Streaming tool-calling & JSON-schema structured output conformance suite",
+      "url": "https://github.com/hanzoai/engine/issues/165",
       "reward_amount": null,
       "reward_currency": null,
       "assigned": false,
@@ -1581,20 +1581,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-11-16T23:36:03Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6433227640",
-      "source": "github",
-      "repo": "hanzoai/agents",
-      "number": 77,
-      "title": "Long-horizon coding-agent evaluation on Visor (SWE-bench Pro V2)",
-      "url": "https://github.com/hanzoai/agents/issues/77",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-16T23:35:37Z",
       "status": "open",
       "flags": []
     },
