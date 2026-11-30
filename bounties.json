@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T20:19:48.260Z",
-  "count": 115,
+  "generated": "2026-11-30T07:46:48.819Z",
+  "count": 112,
   "bounties": [
     {
       "id": "gh:6310407130",
@@ -111,34 +111,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-11-07T18:03:21Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6248355169",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4243,
-      "title": "[Bounty] [Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4243",
-      "reward_amount": 750,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-11-06T18:27:20Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6244933000",
-      "source": "github",
-      "repo": "tenstorrent/tt-metal",
-      "number": 64647,
-      "title": "[Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues",
-      "url": "https://github.com/tenstorrent/tt-metal/issues/64647",
-      "reward_amount": 750,
-      "reward_currency": "USD/USDC",
-      "assigned": true,
-      "posted_at": "2026-11-06T14:55:51Z",
       "status": "open",
       "flags": []
     },
@@ -409,6 +381,20 @@
       "flags": []
     },
     {
+      "id": "gh:6685161311",
+      "source": "github",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4410,
+      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
+      "reward_amount": 175,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-11-29T22:42:44Z",
+      "status": "open",
+      "flags": []
+    },
+    {
       "id": "gh:6681607806",
       "source": "github",
       "repo": "IES-BoilerRoom/axi4-crossbar-qos-arbiter",
@@ -503,6 +489,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-11-19T08:41:47Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:6685161222",
+      "source": "github",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4409,
+      "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
+      "reward_amount": 150,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-11-29T22:42:44Z",
       "status": "open",
       "flags": []
     },
@@ -675,6 +675,20 @@
       "flags": []
     },
     {
+      "id": "gh:6685925539",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1448,
+      "title": "[radar] SN open bounty 2026-11-29T23:59",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1448",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-11-29T23:59:33Z",
+      "status": "open",
+      "flags": []
+    },
+    {
       "id": "gh:6681967584",
       "source": "github",
       "repo": "relayhop/sn-monetization-runtime",
@@ -727,20 +741,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-11-29T15:26:43Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6674177583",
-      "source": "github",
-      "repo": "odiseo159-beep/mergit-demo",
-      "number": 112,
-      "title": "Add parseFundCommand: \"put 0.0005 ETH on <issue link>\" → amount and issue",
-      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/112",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-29T03:03:41Z",
       "status": "open",
       "flags": []
     },
@@ -899,20 +899,6 @@
       "flags": []
     },
     {
-      "id": "gh:6641793453",
-      "source": "github",
-      "repo": "hanzoai/python-sdk",
-      "number": 55,
-      "title": "[Intern] Quickstart, async streaming & MCP/IAM example verification on Python 3.12+",
-      "url": "https://github.com/hanzoai/python-sdk/issues/55",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-27T07:10:59Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6641793324",
       "source": "github",
       "repo": "hanzoai/o11y",
@@ -1021,34 +1007,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-11-27T07:10:50Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6641791236",
-      "source": "github",
-      "repo": "hanzoai/engine",
-      "number": 164,
-      "title": "[Intern] Cross-platform local `zen-nano` inference QA (OpenAI, Anthropic, Embeddings & `/ui`)",
-      "url": "https://github.com/hanzoai/engine/issues/164",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-27T07:10:48Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6641791317",
-      "source": "github",
-      "repo": "hanzoai/engine",
-      "number": 165,
-      "title": "[Intern] Streaming tool-calling & JSON-schema structured output conformance suite",
-      "url": "https://github.com/hanzoai/engine/issues/165",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-27T07:10:48Z",
       "status": "open",
       "flags": []
     },
@@ -1291,6 +1249,20 @@
       "flags": []
     },
     {
+      "id": "gh:6609596770",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1444,
+      "title": "[radar] SN open bounty 2026-11-25T17:05",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1444",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-11-25T17:05:04Z",
+      "status": "open",
+      "flags": []
+    },
+    {
       "id": "gh:6592647941",
       "source": "github",
       "repo": "incidere/solana-agent-bounties",
@@ -1525,20 +1497,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-11-16T23:36:56Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6433234084",
-      "source": "github",
-      "repo": "hanzoai/agents",
-      "number": 79,
-      "title": "Automatic prompt and workflow optimization (DSPy)",
-      "url": "https://github.com/hanzoai/agents/issues/79",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-16T23:36:03Z",
       "status": "open",
       "flags": []
     },
