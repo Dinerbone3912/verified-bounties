@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T20:39:22.875Z",
-  "count": 132,
+  "generated": "2026-12-05T07:17:03.768Z",
+  "count": 126,
   "bounties": [
     {
       "id": "gh:5754154619",
@@ -13,20 +13,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-10-08T01:05:18Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:5493178011",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 1589,
-      "title": "[Bounty] [Bounty $3000] Fix distributed LayerNorm/RMSNorm 2D-core-grid row-stride corrupt",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/1589",
-      "reward_amount": 3000,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-09-17T22:05:32Z",
       "status": "open",
       "flags": []
     },
@@ -577,20 +563,6 @@
       "flags": []
     },
     {
-      "id": "gh:5556776923",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 1634,
-      "title": "[Bounty] [Bounty] Fix one deterministic agent-card discovery regression",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/1634",
-      "reward_amount": 99,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-09-23T17:06:27Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6593660372",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -699,6 +671,48 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-02T12:24:11Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:6804652824",
+      "source": "github",
+      "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+      "number": 131,
+      "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-05T01:10:15Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:6804652124",
+      "source": "github",
+      "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+      "number": 128,
+      "title": "[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-05T01:10:12Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:6804651887",
+      "source": "github",
+      "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+      "number": 127,
+      "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
+      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-05T01:10:10Z",
       "status": "open",
       "flags": []
     },
@@ -1291,62 +1305,6 @@
       "flags": []
     },
     {
-      "id": "gh:6657332529",
-      "source": "github",
-      "repo": "odiseo159-beep/mergit",
-      "number": 29,
-      "title": "Show escrow v3 and v4 payments on the builder record",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-28T01:40:34Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6657332007",
-      "source": "github",
-      "repo": "odiseo159-beep/mergit",
-      "number": 28,
-      "title": "Make mergit_fund_link warn when the issue already has a live bounty",
-      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-28T01:40:30Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6651094947",
-      "source": "github",
-      "repo": "Ikalus1988/MisakaNet",
-      "number": 5905,
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5905",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-27T17:04:08Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6651094733",
-      "source": "github",
-      "repo": "Ikalus1988/MisakaNet",
-      "number": 5904,
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5904",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-27T17:04:07Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6649769108",
       "source": "github",
       "repo": "alfrexo95/bounty-bot",
@@ -1739,20 +1697,6 @@
       "flags": []
     },
     {
-      "id": "gh:6414435271",
-      "source": "github",
-      "repo": "zoo-apps/gym",
-      "number": 7,
-      "title": "Open reasoning RL / GRPO training pipeline",
-      "url": "https://github.com/zoo-apps/gym/issues/7",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-11-16T04:52:02Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6468771264",
       "source": "github",
       "repo": "PhanKhoa95/oss-bot-trap-benchmark",
@@ -1819,34 +1763,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-11-07T13:19:56Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:5495928597",
-      "source": "github",
-      "repo": "sharmiaalono/go-github",
-      "number": 5,
-      "title": "🎯 Fix pagination inconsistency and parameter handling when `ListOptions.PerPage` is 0",
-      "url": "https://github.com/sharmiaalono/go-github/issues/5",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-09-18T05:13:31Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:5485209890",
-      "source": "github",
-      "repo": "sharmiaalono/go-github",
-      "number": 1,
-      "title": "🎯 Fix pagination inconsistency when ListOptions.PerPage is zero",
-      "url": "https://github.com/sharmiaalono/go-github/issues/1",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-09-17T08:58:35Z",
       "status": "open",
       "flags": []
     }
