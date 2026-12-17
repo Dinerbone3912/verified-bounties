@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:47:08.147Z",
+  "generated": "2026-12-17T21:56:51.383Z",
   "count": 93,
   "bounties": [
     {
@@ -27,34 +27,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-17T09:19:08Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7071782153",
-      "source": "github",
-      "repo": "saidanihocine063-lab/floky-board",
-      "number": 52,
-      "title": "[BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportuni",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/52",
-      "reward_amount": 5000,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T07:03:28Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7071700014",
-      "source": "github",
-      "repo": "digitopia376-sketch/bounty-board",
-      "number": 69,
-      "title": "[BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportunityies found",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/69",
-      "reward_amount": 5000,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T06:57:55Z",
       "status": "open",
       "flags": []
     },
@@ -339,34 +311,6 @@
       "flags": []
     },
     {
-      "id": "gh:7073546604",
-      "source": "github",
-      "repo": "saidanihocine063-lab/floky-board",
-      "number": 54,
-      "title": "[BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/54",
-      "reward_amount": 430,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T08:49:39Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7073528919",
-      "source": "github",
-      "repo": "digitopia376-sketch/bounty-board",
-      "number": 71,
-      "title": "[BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/71",
-      "reward_amount": 430,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T08:48:39Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6263781707",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -475,20 +419,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-16T22:49:49Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7064814965",
-      "source": "github",
-      "repo": "digitopia376-sketch/bounty-board",
-      "number": 62,
-      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/62",
-      "reward_amount": 300,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-16T22:49:47Z",
       "status": "open",
       "flags": []
     },
@@ -731,6 +661,62 @@
       "flags": []
     },
     {
+      "id": "gh:7082060896",
+      "source": "github",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4515,
+      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515",
+      "reward_amount": 50,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-12-17T15:55:02Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7082060664",
+      "source": "github",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4514,
+      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#15",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4514",
+      "reward_amount": 50,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-12-17T15:55:01Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7079813067",
+      "source": "github",
+      "repo": "saidanihocine063-lab/floky-board",
+      "number": 59,
+      "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/59",
+      "reward_amount": 50,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-12-17T14:16:01Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7079764081",
+      "source": "github",
+      "repo": "digitopia376-sketch/bounty-board",
+      "number": 73,
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package coverage by statement count",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/73",
+      "reward_amount": 50,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-12-17T14:13:42Z",
+      "status": "open",
+      "flags": []
+    },
+    {
       "id": "gh:7074085338",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -885,6 +871,20 @@
       "flags": []
     },
     {
+      "id": "gh:7079392768",
+      "source": "github",
+      "repo": "Ikalus1988/MisakaNet",
+      "number": 6787,
+      "title": "[Bounty] `native there` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6787",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-17T13:56:19Z",
+      "status": "open",
+      "flags": []
+    },
+    {
       "id": "gh:7006952898",
       "source": "github",
       "repo": "BrianSeong99/journeyman",
@@ -979,20 +979,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-09T09:33:35Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6892074923",
-      "source": "github",
-      "repo": "Ikalus1988/MisakaNet",
-      "number": 6540,
-      "title": "[Bounty] `assistant home` — answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6540",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-12-09T09:33:22Z",
       "status": "open",
       "flags": []
     },
@@ -1217,6 +1203,20 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-08T19:08:54Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:6878917114",
+      "source": "github",
+      "repo": "Ikalus1988/MisakaNet",
+      "number": 6512,
+      "title": "[Bounty] `current incomplete torrent` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6512",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-08T19:08:42Z",
       "status": "open",
       "flags": []
     },
