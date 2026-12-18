@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T04:56:54.695Z",
-  "count": 93,
+  "generated": "2026-12-18T12:25:57.185Z",
+  "count": 86,
   "bounties": [
     {
       "id": "gh:7074085695",
@@ -381,48 +381,6 @@
       "flags": []
     },
     {
-      "id": "gh:7064829518",
-      "source": "github",
-      "repo": "saidanihocine063-lab/floky-board",
-      "number": 47,
-      "title": "[BOUNTY $300] digitopia376-sketch/bounty-board#62 — [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/47",
-      "reward_amount": 300,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-16T22:50:43Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7064828946",
-      "source": "github",
-      "repo": "saidanihocine063-lab/floky-board",
-      "number": 46,
-      "title": "[BOUNTY $300] digitopia376-sketch/bounty-board#63 — [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/46",
-      "reward_amount": 300,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-16T22:50:40Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7064815563",
-      "source": "github",
-      "repo": "digitopia376-sketch/bounty-board",
-      "number": 63,
-      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/63",
-      "reward_amount": 300,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-16T22:49:49Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6541993112",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -475,20 +433,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-17T02:53:00Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7064828426",
-      "source": "github",
-      "repo": "saidanihocine063-lab/floky-board",
-      "number": 45,
-      "title": "[BOUNTY $200] digitopia376-sketch/bounty-board#64 — [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/45",
-      "reward_amount": 200,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-16T22:50:38Z",
       "status": "open",
       "flags": []
     },
@@ -591,20 +535,6 @@
       "flags": []
     },
     {
-      "id": "gh:7064827868",
-      "source": "github",
-      "repo": "saidanihocine063-lab/floky-board",
-      "number": 44,
-      "title": "[BOUNTY $150] digitopia376-sketch/bounty-board#65 — [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/44",
-      "reward_amount": 150,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-16T22:50:36Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7064816639",
       "source": "github",
       "repo": "digitopia376-sketch/bounty-board",
@@ -689,20 +619,6 @@
       "flags": []
     },
     {
-      "id": "gh:7079813067",
-      "source": "github",
-      "repo": "saidanihocine063-lab/floky-board",
-      "number": 59,
-      "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#73 — [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go package cov",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/59",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T14:16:01Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7079764081",
       "source": "github",
       "repo": "digitopia376-sketch/bounty-board",
@@ -741,20 +657,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-17T09:19:07Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7072859830",
-      "source": "github",
-      "repo": "saidanihocine063-lab/floky-board",
-      "number": 53,
-      "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/53",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T08:09:25Z",
       "status": "open",
       "flags": []
     },
