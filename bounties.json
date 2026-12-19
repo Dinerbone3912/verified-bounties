@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:52:31.446Z",
+  "generated": "2026-12-19T21:07:04.807Z",
   "count": 75,
   "bounties": [
     {
@@ -283,12 +283,12 @@
       "flags": []
     },
     {
-      "id": "gh:7074084736",
+      "id": "gh:7074084941",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4497,
-      "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
+      "number": 4498,
+      "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
       "reward_amount": 430,
       "reward_currency": "USD/USDC",
       "assigned": false,
@@ -297,12 +297,12 @@
       "flags": []
     },
     {
-      "id": "gh:7074084941",
+      "id": "gh:7074084736",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4498,
-      "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
+      "number": 4497,
+      "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
       "reward_amount": 430,
       "reward_currency": "USD/USDC",
       "assigned": false,
