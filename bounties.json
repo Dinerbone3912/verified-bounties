@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T21:49:06.390Z",
-  "count": 78,
+  "generated": "2026-12-19T04:49:55.059Z",
+  "count": 80,
   "bounties": [
     {
       "id": "gh:7074085695",
@@ -475,6 +475,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-17T02:53:01Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7068313464",
+      "source": "github",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4486,
+      "title": "[Bounty] [BOUNTY $150] digitopia376-sketch/bounty-board#65 — [BOUNTY $150] bad-antics/lat",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4486",
+      "reward_amount": 150,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-12-17T02:53:00Z",
       "status": "open",
       "flags": []
     },
@@ -1007,6 +1021,20 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-08T21:04:46Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:6881076695",
+      "source": "github",
+      "repo": "decentralpark1/bounty-tmplseek",
+      "number": 5,
+      "title": "[loaders] Remember where a template was found",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/5",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-08T21:04:44Z",
       "status": "open",
       "flags": []
     },
