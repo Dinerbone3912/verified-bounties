@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T11:48:19.188Z",
-  "count": 80,
+  "generated": "2026-12-19T16:52:31.446Z",
+  "count": 75,
   "bounties": [
     {
       "id": "gh:7074085695",
@@ -395,20 +395,6 @@
       "flags": []
     },
     {
-      "id": "gh:7068313308",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4485,
-      "title": "[Bounty] [BOUNTY $200] digitopia376-sketch/bounty-board#64 — [BOUNTY $200] bad-antics/lat",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4485",
-      "reward_amount": 200,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T02:53:00Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6485740693",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -475,20 +461,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-17T02:53:01Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7068313464",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4486,
-      "title": "[Bounty] [BOUNTY $150] digitopia376-sketch/bounty-board#65 — [BOUNTY $150] bad-antics/lat",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4486",
-      "reward_amount": 150,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T02:53:00Z",
       "status": "open",
       "flags": []
     },
@@ -689,20 +661,6 @@
       "flags": []
     },
     {
-      "id": "gh:6968600077",
-      "source": "github",
-      "repo": "siccfo/sic-escrow",
-      "number": 26,
-      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
-      "url": "https://github.com/siccfo/sic-escrow/issues/26",
-      "reward_amount": 15,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-12T17:44:19Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6968599426",
       "source": "github",
       "repo": "siccfo/sic-escrow",
@@ -731,16 +689,30 @@
       "flags": []
     },
     {
-      "id": "gh:6968599742",
+      "id": "gh:7121548735",
       "source": "github",
-      "repo": "siccfo/sic-escrow",
-      "number": 25,
-      "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)",
-      "url": "https://github.com/siccfo/sic-escrow/issues/25",
-      "reward_amount": 10,
-      "reward_currency": "USD/USDC",
+      "repo": "Ikalus1988/MisakaNet",
+      "number": 6865,
+      "title": "[Bounty] `files local path task` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6865",
+      "reward_amount": null,
+      "reward_currency": null,
       "assigned": false,
-      "posted_at": "2026-12-12T17:44:17Z",
+      "posted_at": "2026-12-19T12:51:03Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7120901659",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1479,
+      "title": "[radar] SN open bounty 2026-12-19T11:53",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1479",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-19T11:53:15Z",
       "status": "open",
       "flags": []
     },
@@ -839,20 +811,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-12T20:55:18Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6892088948",
-      "source": "github",
-      "repo": "Ikalus1988/MisakaNet",
-      "number": 6544,
-      "title": "[Bounty] `check openssh pinned` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6544",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-12-09T09:34:06Z",
       "status": "open",
       "flags": []
     },
@@ -1007,34 +965,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-08T21:04:47Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6881077214",
-      "source": "github",
-      "repo": "decentralpark1/bounty-tmplseek",
-      "number": 6,
-      "title": "[loaders] Transform names before lookup",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/6",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-12-08T21:04:46Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6881076695",
-      "source": "github",
-      "repo": "decentralpark1/bounty-tmplseek",
-      "number": 5,
-      "title": "[loaders] Remember where a template was found",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/5",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-12-08T21:04:44Z",
       "status": "open",
       "flags": []
     },
