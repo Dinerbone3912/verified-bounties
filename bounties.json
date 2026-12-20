@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:07:04.807Z",
-  "count": 75,
+  "generated": "2026-12-20T04:39:04.152Z",
+  "count": 76,
   "bounties": [
     {
       "id": "gh:7074085695",
@@ -685,6 +685,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-12T19:31:40Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7129054138",
+      "source": "github",
+      "repo": "rafarfafara/nexus-1",
+      "number": 18,
+      "title": "Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)",
+      "url": "https://github.com/rafarfafara/nexus-1/issues/18",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-19T23:18:11Z",
       "status": "open",
       "flags": []
     },
