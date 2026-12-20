@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T17:07:28.171Z",
+  "generated": "2026-12-20T21:23:40.523Z",
   "count": 88,
   "bounties": [
     {
@@ -289,20 +289,6 @@
       "number": 4498,
       "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
-      "reward_amount": 430,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T09:19:06Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7074084736",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4497,
-      "title": "[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497",
       "reward_amount": 430,
       "reward_currency": "USD/USDC",
       "assigned": false,
@@ -619,6 +605,20 @@
       "flags": []
     },
     {
+      "id": "gh:7142159233",
+      "source": "github",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4536,
+      "title": "[Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536",
+      "reward_amount": 25,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-12-20T20:09:51Z",
+      "status": "open",
+      "flags": []
+    },
+    {
       "id": "gh:7139921263",
       "source": "github",
       "repo": "siccfo/sic-escrow",
@@ -685,6 +685,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-12T19:31:40Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7140788048",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1482,
+      "title": "[radar] SN open bounty 2026-12-20T18:14",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1482",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-20T18:14:50Z",
       "status": "open",
       "flags": []
     },
@@ -1133,20 +1147,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-08T21:05:41Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:6881078227",
-      "source": "github",
-      "repo": "decentralpark1/bounty-tmplseek",
-      "number": 8,
-      "title": "[loaders] Hide templates from listings",
-      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/8",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-12-08T21:04:49Z",
       "status": "open",
       "flags": []
     },
