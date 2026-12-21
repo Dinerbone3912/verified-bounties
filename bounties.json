@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T21:23:40.523Z",
+  "generated": "2026-12-21T05:06:23.970Z",
   "count": 88,
   "bounties": [
     {
@@ -279,20 +279,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-11-11T01:28:10Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7074084941",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4498,
-      "title": "[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498",
-      "reward_amount": 430,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T09:19:06Z",
       "status": "open",
       "flags": []
     },
@@ -577,20 +563,6 @@
       "flags": []
     },
     {
-      "id": "gh:7074085127",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4499,
-      "title": "[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#15",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T09:19:07Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6403196043",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -685,6 +657,34 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-12T19:31:40Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7146256889",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1484,
+      "title": "[radar] SN open bounty 2026-12-21T01:58",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1484",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-21T01:58:09Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7143647801",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1483,
+      "title": "[radar] SN open bounty 2026-12-20T22:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1483",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-20T22:16:01Z",
       "status": "open",
       "flags": []
     },
