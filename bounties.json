@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:06:23.970Z",
+  "generated": "2026-12-21T14:50:54.424Z",
   "count": 88,
   "bounties": [
     {
@@ -549,20 +549,6 @@
       "flags": []
     },
     {
-      "id": "gh:7074085338",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4500,
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-17T09:19:08Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6403196043",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -657,6 +643,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-12T19:31:40Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7151896531",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1485,
+      "title": "[radar] SN open bounty 2026-12-21T08:45",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1485",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-21T08:45:00Z",
       "status": "open",
       "flags": []
     },
