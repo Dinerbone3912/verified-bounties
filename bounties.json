@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T22:41:57.003Z",
-  "count": 98,
+  "generated": "2026-12-25T05:37:29.425Z",
+  "count": 97,
   "bounties": [
     {
       "id": "gh:6930616486",
@@ -395,20 +395,6 @@
       "flags": []
     },
     {
-      "id": "gh:7227798565",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4541,
-      "title": "[Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper Trading &",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4541",
-      "reward_amount": 150,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-23T20:49:01Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7068313611",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -493,20 +479,6 @@
       "flags": []
     },
     {
-      "id": "gh:7227798764",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4542,
-      "title": "[Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese R",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4542",
-      "reward_amount": 75,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-23T20:49:02Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6593660372",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -517,6 +489,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-11-24T23:39:11Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7259613163",
+      "source": "github",
+      "repo": "zhangjiayang6835-cyber/bounty-plaza",
+      "number": 4561,
+      "title": "[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561",
+      "reward_amount": 50,
+      "reward_currency": "USD/USDC",
+      "assigned": false,
+      "posted_at": "2026-12-25T00:42:58Z",
       "status": "open",
       "flags": []
     },
@@ -689,34 +675,6 @@
       "flags": []
     },
     {
-      "id": "gh:7227798945",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4543,
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1737 — [BOUNTY][Docs] Simplified Chinese (zh-CN) Ligh",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4543",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-23T20:49:02Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7227291107",
-      "source": "github",
-      "repo": "digitopia376-sketch/bounty-board",
-      "number": 87,
-      "title": "[BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-prototype#45 — [BOUNTY][Docs] 日本語 (ja) MCP連携ガイド — x402/Base USDC クイックスタート（$50提案）",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/87",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": true,
-      "posted_at": "2026-12-23T20:26:48Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7082060896",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -815,6 +773,48 @@
       "flags": []
     },
     {
+      "id": "gh:7259862668",
+      "source": "github",
+      "repo": "alfrexo95/bounty-bot",
+      "number": 144,
+      "title": "🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/144",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-25T00:58:23Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7259155868",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1500,
+      "title": "[radar] SN open bounty 2026-12-25T00:16",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1500",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-25T00:16:23Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7258343819",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1499,
+      "title": "[radar] SN open bounty 2026-12-24T23:25",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1499",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-24T23:25:18Z",
+      "status": "open",
+      "flags": []
+    },
+    {
       "id": "gh:7255065121",
       "source": "github",
       "repo": "relayhop/sn-monetization-runtime",
@@ -825,20 +825,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-24T20:09:51Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7253849113",
-      "source": "github",
-      "repo": "digitopia376-sketch/bounty-board",
-      "number": 115,
-      "title": "[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with \"invali",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/115",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-12-24T19:01:26Z",
       "status": "open",
       "flags": []
     },
