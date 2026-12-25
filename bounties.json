@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T05:37:29.425Z",
-  "count": 97,
+  "generated": "2026-12-25T13:29:03.919Z",
+  "count": 96,
   "bounties": [
     {
       "id": "gh:6930616486",
@@ -437,20 +437,6 @@
       "flags": []
     },
     {
-      "id": "gh:7227799136",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4544,
-      "title": "[Bounty] [BOUNTY $100] urllib3/urllib3#5486 — [Bounty proposal] Simplified Chinese README",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4544",
-      "reward_amount": 100,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-23T20:49:03Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7227801224",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -605,20 +591,6 @@
       "flags": []
     },
     {
-      "id": "gh:7227799898",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4548,
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1741 — [BOUNTY][Docs] Indonesian (id) Custom AI API g",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4548",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-23T20:49:05Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7227800130",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -629,34 +601,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-23T20:49:05Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7227799541",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4546,
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1738 — [BOUNTY][Docs] Arabic (ar) FAQ + Getting Start",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4546",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-23T20:49:04Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7227799708",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4547,
-      "title": "[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1739 — [BOUNTY][Docs] Korean (ko) FAQ guide (docs/gui",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4547",
-      "reward_amount": 50,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-23T20:49:04Z",
       "status": "open",
       "flags": []
     },
@@ -769,6 +713,34 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-12T19:31:40Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7264911100",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1502,
+      "title": "[radar] SN open bounty 2026-12-25T06:23",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1502",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-25T06:23:29Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7264333454",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1501,
+      "title": "[radar] SN open bounty 2026-12-25T05:46",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1501",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-25T05:46:02Z",
       "status": "open",
       "flags": []
     },
@@ -1203,6 +1175,20 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-21T21:02:49Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7159991850",
+      "source": "github",
+      "repo": "XHToken/spark-ace-harness",
+      "number": 7,
+      "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛",
+      "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-21T15:35:17Z",
       "status": "open",
       "flags": []
     },
