@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T01:42:45.012Z",
+  "generated": "2026-12-29T14:51:21.306Z",
   "count": 100,
   "bounties": [
     {
@@ -913,20 +913,6 @@
       "flags": []
     },
     {
-      "id": "gh:7315805474",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4612,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3151 — [bounty] Python port — wait times ",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4612",
-      "reward_amount": 25,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-27T19:23:04Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7311679654",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -979,6 +965,34 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-20T17:03:34Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7356478950",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1514,
+      "title": "[radar] SN open bounty 2026-12-29T10:45",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1514",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-29T10:45:17Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7348106318",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1513,
+      "title": "[radar] SN open bounty 2026-12-29T02:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1513",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-29T02:19:35Z",
       "status": "open",
       "flags": []
     },
@@ -1049,20 +1063,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-28T00:55:32Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7316846201",
-      "source": "github",
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1508,
-      "title": "[radar] SN open bounty 2026-12-27T20:34",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1508",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-12-27T20:34:13Z",
       "status": "open",
       "flags": []
     },
