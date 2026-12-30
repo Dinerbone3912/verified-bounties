@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T05:54:18.830Z",
-  "count": 101,
+  "generated": "2026-12-30T13:58:56.157Z",
+  "count": 98,
   "bounties": [
     {
       "id": "gh:7298858861",
@@ -605,20 +605,6 @@
       "flags": []
     },
     {
-      "id": "gh:7280841083",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4565,
-      "title": "[Bounty] [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: do",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4565",
-      "reward_amount": 100,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-26T00:16:02Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:6593660372",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -909,34 +895,6 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-27T23:07:10Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7311679654",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4610,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: w",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4610",
-      "reward_amount": 25,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-27T14:51:27Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7298858999",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4590,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4590",
-      "reward_amount": 25,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-26T22:09:31Z",
       "status": "open",
       "flags": []
     },
