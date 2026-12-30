@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T23:22:53.988Z",
-  "count": 100,
+  "generated": "2026-12-30T05:54:18.830Z",
+  "count": 101,
   "bounties": [
     {
       "id": "gh:7298858861",
@@ -965,6 +965,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-20T17:03:34Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7375731231",
+      "source": "github",
+      "repo": "zen8labs/Credenza",
+      "number": 4,
+      "title": "[Bounty $0] List GameCube .dol homebrew in the library",
+      "url": "https://github.com/zen8labs/Credenza/issues/4",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-30T03:13:28Z",
       "status": "open",
       "flags": []
     },
