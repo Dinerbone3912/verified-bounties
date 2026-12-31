@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T14:16:38.801Z",
+  "generated": "2026-12-31T23:23:24.071Z",
   "count": 98,
   "bounties": [
     {
@@ -899,16 +899,30 @@
       "flags": []
     },
     {
-      "id": "gh:7139921263",
+      "id": "gh:7416225262",
       "source": "github",
-      "repo": "siccfo/sic-escrow",
-      "number": 111,
-      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
-      "url": "https://github.com/siccfo/sic-escrow/issues/111",
-      "reward_amount": 25,
-      "reward_currency": "USD/USDC",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1516,
+      "title": "[radar] SN open bounty 2026-12-31T18:36",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1516",
+      "reward_amount": null,
+      "reward_currency": null,
       "assigned": false,
-      "posted_at": "2026-12-20T17:03:34Z",
+      "posted_at": "2026-12-31T18:36:29Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7411744443",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1515,
+      "title": "[radar] SN open bounty 2026-12-31T14:19",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1515",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-31T14:19:37Z",
       "status": "open",
       "flags": []
     },
@@ -1021,20 +1035,6 @@
       "reward_currency": null,
       "assigned": false,
       "posted_at": "2026-12-28T07:58:05Z",
-      "status": "open",
-      "flags": []
-    },
-    {
-      "id": "gh:7320585898",
-      "source": "github",
-      "repo": "relayhop/sn-monetization-runtime",
-      "number": 1509,
-      "title": "[radar] SN open bounty 2026-12-28T00:55",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1509",
-      "reward_amount": null,
-      "reward_currency": null,
-      "assigned": false,
-      "posted_at": "2026-12-28T00:55:32Z",
       "status": "open",
       "flags": []
     },
