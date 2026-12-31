@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T13:58:56.157Z",
+  "generated": "2026-12-31T00:08:43.368Z",
   "count": 98,
   "bounties": [
     {
@@ -885,20 +885,6 @@
       "flags": []
     },
     {
-      "id": "gh:7319051162",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4613,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4613",
-      "reward_amount": 25,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-27T23:07:10Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7142159233",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -923,6 +909,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-20T17:03:34Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7398273755",
+      "source": "github",
+      "repo": "INDIGOAZUL/la-tanda-web",
+      "number": 450,
+      "title": "[BUG] Install banner covers the header on Android and comes back after closing",
+      "url": "https://github.com/INDIGOAZUL/la-tanda-web/issues/450",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2026-12-30T23:40:40Z",
       "status": "open",
       "flags": []
     },
