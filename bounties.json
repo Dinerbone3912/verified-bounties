@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T06:22:47.786Z",
-  "count": 99,
+  "generated": "2027-01-01T19:42:09.507Z",
+  "count": 101,
   "bounties": [
     {
       "id": "gh:7298858861",
@@ -871,20 +871,6 @@
       "flags": []
     },
     {
-      "id": "gh:7322236156",
-      "source": "github",
-      "repo": "zhangjiayang6835-cyber/bounty-plaza",
-      "number": 4616,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-L",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4616",
-      "reward_amount": 25,
-      "reward_currency": "USD/USDC",
-      "assigned": false,
-      "posted_at": "2026-12-28T02:51:00Z",
-      "status": "open",
-      "flags": []
-    },
-    {
       "id": "gh:7142159233",
       "source": "github",
       "repo": "zhangjiayang6835-cyber/bounty-plaza",
@@ -895,6 +881,48 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-20T20:09:51Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7433062342",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1520,
+      "title": "[radar] SN open bounty 2027-01-01T16:35",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1520",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2027-01-01T16:35:17Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7431477001",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1519,
+      "title": "[radar] SN open bounty 2027-01-01T14:51",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1519",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2027-01-01T14:51:08Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7426221007",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1518,
+      "title": "[radar] SN open bounty 2027-01-01T08:04",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1518",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2027-01-01T08:04:14Z",
       "status": "open",
       "flags": []
     },
