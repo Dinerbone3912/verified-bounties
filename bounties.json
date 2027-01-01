@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T23:23:24.071Z",
-  "count": 98,
+  "generated": "2027-01-01T06:22:47.786Z",
+  "count": 99,
   "bounties": [
     {
       "id": "gh:7298858861",
@@ -895,6 +895,20 @@
       "reward_currency": "USD/USDC",
       "assigned": false,
       "posted_at": "2026-12-20T20:09:51Z",
+      "status": "open",
+      "flags": []
+    },
+    {
+      "id": "gh:7420964551",
+      "source": "github",
+      "repo": "relayhop/sn-monetization-runtime",
+      "number": 1517,
+      "title": "[radar] SN open bounty 2027-01-01T00:18",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1517",
+      "reward_amount": null,
+      "reward_currency": null,
+      "assigned": false,
+      "posted_at": "2027-01-01T00:18:15Z",
       "status": "open",
       "flags": []
     },
